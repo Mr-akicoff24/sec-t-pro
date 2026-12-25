@@ -5,12 +5,12 @@ import {
   getAssignmentTitles,
   getAssignmentById,
   getStatistics,
-  getHighPriorityAssignments,
-  getAssignmentbycourse,
-  getComplatedPercentage,
+  getHighPriorityAssignment,
+  getAssignmentsByCourse,
+  getCompletedPercentage,
   searchAssignments,
 } from "./assignmentUtils.js";
-/*
+
 console.log("Pending assignments:");
 console.log(getPendingAssignments(assignments));
 
@@ -22,16 +22,15 @@ console.log(getAssignmentById(assignments, 2));
 
 console.log("Assignment statistics:");
 console.log(getStatistics(assignments));
-*/
 
 console.log("High priority assignments:");
-console.log(getHighPriorityAssignments(assignments));
+console.log(getHighPriorityAssignment(assignments));
 
-console.log("Assignment by coursename:");
-console.log(getAssignmentbycourse(assignments,"Web Programming"));
+console.log("Assignments by coursename:");
+console.log(getAssignmentsByCourse(assignments, "Web Programming"));
 
-console.log("Complated assignments:");
-console.log(getComplatedPercentage(assignments));
+console.log("Completed assignments:");
+console.log(getCompletedPercentage(assignments));
 
 console.log("Search assignments:");
-console.log(searchAssignments(assignments,"database"));
+console.log(searchAssignments(assignments, "database"));

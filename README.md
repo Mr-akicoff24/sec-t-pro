@@ -18,3 +18,6 @@ manage assignments, programming labs, and deadlines.
 - Update assignments
 - Delete assignments
 - Track assignment status
+
+ ## export PATH=/d/Dowload/node.js:$PATH
+ 
